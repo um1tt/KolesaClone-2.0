@@ -6,7 +6,7 @@ class TimeStampedModel(models.Model):
     updated_at = models.DateTimeField(auto_now=True)
 
     class Meta:
-        abstact = True
+        abstract = True
     
 class SoftDeleteModel(models.Model):
     is_deleted = models.BooleanField(default=False)
