@@ -1,0 +1,7 @@
+INFO 2026-05-14 18:48:07,019 autoreload Watching for file changes with StatReloader
+INFO 2026-05-14 18:49:30,603 autoreload C:\Users\user\Desktop\proverka\core\settings.py changed, reloading.
+INFO 2026-05-14 18:49:31,402 autoreload Watching for file changes with StatReloader
+INFO 2026-05-14 18:49:31,805 autoreload Watching for file changes with StatReloader
+INFO 2026-05-14 18:49:53,364 autoreload /app/core/settings.py changed, reloading.
+INFO 2026-05-14 18:49:54,003 autoreload C:\Users\user\Desktop\proverka\core\settings.py changed, reloading.
+INFO 2026-05-14 18:50:39,956 autoreload Watching for file changes with StatReloader

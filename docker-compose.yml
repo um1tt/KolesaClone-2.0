@@ -1,0 +1,35 @@
+services:
+  web:
+    build: .
+    container_name: kolesa_web
+    command: daphne -b 0.0.0.0 -p 8000 core.asgi:application
+    volumes:
+      - .:/app
+    ports:
+      - "8000:8000"
+    depends_on:
+      - redis
+
+  redis:
+    image: redis:7
+    container_name: kolesa_redis
+    ports:
+      - "6379:6379"
+
+  celery:
+    build: .
+    container_name: kolesa_celery
+    command: celery -A core worker -l info
+    volumes:
+      - .:/app
+    depends_on:
+      - redis
+
+  celery-beat:
+    build: .
+    container_name: kolesa_celery_beat
+    command: celery -A core beat -l info
+    volumes:
+      - .:/app
+    depends_on:
+      - redis

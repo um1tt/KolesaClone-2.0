@@ -1,8 +1,13 @@
-from django.urls import path
-from .views import MakeListView, CarModelListView, FeatureListView
+from django.urls import include, path
+from rest_framework.routers import DefaultRouter
+
+from .views import CarModelViewSet, FeatureViewSet, MakeViewSet
+
+router = DefaultRouter()
+router.register("makes", MakeViewSet, basename="make")
+router.register("models", CarModelViewSet, basename="model")
+router.register("features", FeatureViewSet, basename="feature")
 
 urlpatterns = [
-    path("catalog/makes/", MakeListView.as_view(), name="make-list"),
-    path("catalog/models/", CarModelListView.as_view(), name="car-model-list"),
-    path("catalog/features/", FeatureListView.as_view(), name="feature-list"),
+    path("", include(router.urls)),
 ]

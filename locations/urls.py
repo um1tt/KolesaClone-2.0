@@ -1,7 +1,12 @@
-from django.urls import path
-from .views import CountryListView, CityListView
+from django.urls import include, path
+from rest_framework.routers import DefaultRouter
+
+from .views import CityViewSet, CountryViewSet
+
+router = DefaultRouter()
+router.register("countries", CountryViewSet, basename="country")
+router.register("cities", CityViewSet, basename="city")
 
 urlpatterns = [
-    path("locations/countries/", CountryListView.as_view(), name="country-list"),
-    path("locations/cities/", CityListView.as_view(), name="city-list"),
+    path("", include(router.urls)),
 ]
