@@ -1,7 +1,7 @@
 # KolesaClone 2.0
 
 KolesaClone 2.0 is a Django REST Framework backend project for a car marketplace platform.  
-The project includes JWT authentication, custom user model, listing management, catalog and location APIs, Swagger/ReDoc documentation, Redis, Celery, WebSocket notifications, Docker, tests, logging, localization, and management commands.
+The project includes JWT authentication, custom user model, listing management, catalog and location APIs, Swagger/ReDoc documentation, Redis, Celery, WebSocket notifications, Docker, tests, logging, localization, and management commands. Project made by Mannapov Aibek, Sainov Shadiyar and Tukenov Aslan.
 
 ## Main Features
 
